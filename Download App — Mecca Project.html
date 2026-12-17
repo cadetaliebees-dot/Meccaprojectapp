@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download App — Mecca Project</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-obsidian: #050f0c;
+      --bg-emerald-card: #0d2b21;
+      --gold-primary: #e4bf56;
+      --gold-bright: #f5d87d;
+      --text-primary: #f4f8f6;
+      --text-secondary: #a7beb4;
+      --border-subtle: rgba(228, 191, 86, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at top center, rgba(16, 185, 129, 0.14), transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(228, 191, 86, 0.12), transparent 40%),
+        linear-gradient(180deg, #040c09 0%, var(--bg-obsidian) 55%, #030907 100%);
+      color: var(--text-primary);
+      overflow-x: hidden;
+    }
+
+    .page-shell {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      min-height: 100vh;
+      padding: 18px 14px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .page-shell {
+        padding: 28px 18px 48px;
+        gap: 16px;
+      }
+    }
+
+    .surface-card {
+      background: linear-gradient(165deg, rgba(13, 43, 33, 0.95), rgba(7, 24, 18, 0.97));
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(10px);
+    }
+
+    .gold-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: rgba(228, 191, 86, 0.14);
+      color: var(--gold-bright);
+      border: 1px solid rgba(228, 191, 86, 0.35);
+    }
+
+    .spec-tile {
+      background: rgba(5, 17, 13, 0.8);
+      border: 1px solid rgba(228, 191, 86, 0.18);
+      border-radius: 13px;
+      padding: 10px 12px;
+    }
+
+    .btn-download-gold {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 13px;
+      border: 1px solid rgba(245, 216, 125, 0.72);
+      background: linear-gradient(135deg, #f5d87d 0%, #e4bf56 50%, #c6962c 100%);
+      color: #06140f;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(228, 191, 86, 0.28);
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .btn-download-gold:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+
+    .btn-download-gold:active {
+      transform: translateY(0);
+    }
+
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(5, 17, 13, 0.72);
+      border: 1px solid rgba(228, 191, 86, 0.14);
+    }
+
+    .step-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: rgba(228, 191, 86, 0.18);
+      border: 1px solid rgba(228, 191, 86, 0.45);
+      color: var(--gold-bright);
+      font-size: 11px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page-shell">
+    <!-- Main App Download Card -->
+    <section class="surface-card p-5 sm:p-6" aria-label="App Download">
+      <div class="flex items-center justify-between gap-2">
+        <span class="gold-pill">Release v1.0.0</span>
+        <span class="text-xs font-semibold text-[#6ee7b7]">Ready to Download</span>
+      </div>
+
+      <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-white mt-3">
+        Download Mecca Project App
+      </h1>
+      <p class="text-xs sm:text-sm text-[#a7beb4] mt-1.5">
+        Download the official Mecca Project v1.0.0 Android app directly to your device.
+      </p>
+
+      <!-- App Metadata Grid -->
+      <div class="grid grid-cols-3 gap-2.5 mt-4">
+        <div class="spec-tile">
+          <div class="text-[10px] uppercase tracking-wider text-[#8faea1] font-semibold">Release</div>
+          <div class="text-sm font-extrabold text-[#f5d87d] mt-0.5">v1.0.0</div>
+        </div>
+        <div class="spec-tile">
+          <div class="text-[10px] uppercase tracking-wider text-[#8faea1] font-semibold">Package Type</div>
+          <div class="text-sm font-extrabold text-white mt-0.5">Android App</div>
+        </div>
+        <div class="spec-tile">
+          <div class="text-[10px] uppercase tracking-wider text-[#8faea1] font-semibold">Platform</div>
+          <div class="text-sm font-extrabold text-white mt-0.5">Android 8.0+</div>
+        </div>
+      </div>
+
+      <!-- File Details Box -->
+      <div class="spec-tile mt-2.5 space-y-1.5 text-xs">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[#8faea1]">File Name:</span>
+          <strong class="text-[#f5d87d] break-all text-right">Mecca.Project.apk</strong>
+        </div>
+        <div class="flex items-start justify-between gap-2 pt-1 border-t border-[rgba(228,191,86,0.12)]">
+          <span class="text-[#8faea1] shrink-0">Download URL:</span>
+          <a
+            href="https://github.com/cadetaliebees-dot/Fromdashboard-/releases/download/v1.0.0/Mecca.Project.apk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[#6ee7b7] underline break-all text-right font-medium"
+          >
+            https://github.com/cadetaliebees-dot/Fromdashboard-/releases/download/v1.0.0/Mecca.Project.apk
+          </a>
+        </div>
+      </div>
+
+      <!-- Single Primary Download App CTA Button -->
+      <div class="mt-4">
+        <a
+          id="downloadAppLink"
+          href="https://github.com/cadetaliebees-dot/Fromdashboard-/releases/download/v1.0.0/Mecca.Project.apk"
+          download="Mecca.Project.apk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-download-gold"
+        >
+          <span aria-hidden="true">⬇</span>
+          <span>Download App</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Release Notes Card -->
+    <section class="surface-card p-4 sm:p-5" aria-label="Release Notes">
+      <div class="flex items-center justify-between gap-2 mb-2.5">
+        <h2 class="text-sm font-extrabold text-white">Release Notes (v1.0.0)</h2>
+        <a
+          href="https://github.com/cadetaliebees-dot/Fromdashboard-/releases/download/v1.0.0/Mecca.Project.apk"
+          download="Mecca.Project.apk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-xs font-bold text-[#f5d87d] underline"
+        >
+          Download v1.0.0 App
+        </a>
+      </div>
+      <ul class="space-y-2 text-xs text-[#c7ddd3] list-disc pl-4">
+        <li>
+          Official Android app package:
+          <a
+            href="https://github.com/cadetaliebees-dot/Fromdashboard-/releases/download/v1.0.0/Mecca.Project.apk"
+            download="Mecca.Project.apk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[#f5d87d] underline break-all"
+          >
+            Mecca.Project.apk
+          </a>
+        </li>
+        <li>
+          Published under release <strong class="text-white">v1.0.0</strong> for devices running <strong class="text-white">Android 8.0+</strong>.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Android Installation Steps Card -->
+    <section class="surface-card p-4 sm:p-5" aria-label="Installation Steps">
+      <h2 class="text-sm font-extrabold text-white mb-3">How to Install on Android</h2>
+
+      <div class="space-y-2.5 text-xs">
+        <div class="step-row">
+          <span class="step-badge">1</span>
+          <div class="text-[#d2e4dc]">
+            Tap <strong class="text-[#f5d87d]">Download App</strong> above to download <strong class="text-white">Mecca.Project.apk</strong> to your Android device.
+          </div>
+        </div>
+
+        <div class="step-row">
+          <span class="step-badge">2</span>
+          <div class="text-[#d2e4dc]">
+            Open your browser's <strong class="text-white">Downloads</strong> notification or folder and tap <strong class="text-[#f5d87d]">Mecca.Project.apk</strong>.
+          </div>
+        </div>
+
+        <div class="step-row">
+          <span class="step-badge">3</span>
+          <div class="text-[#d2e4dc]">
+            If prompted by Android, allow <strong class="text-white">Install unknown apps</strong> for your browser, then tap <strong class="text-[#6ee7b7]">Install</strong> to complete setup.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
